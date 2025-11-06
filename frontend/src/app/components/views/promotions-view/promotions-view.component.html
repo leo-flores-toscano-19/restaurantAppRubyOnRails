@@ -1,0 +1,102 @@
+<div class="bg-white rounded-lg shadow-md p-6">
+  <h1 class="text-2xl font-bold text-gray-800 mb-6">Active Promotions</h1>
+  
+  @if (loading) {
+    <div class="text-center py-12">
+      <div class="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-purple-600"></div>
+      <p class="mt-4 text-gray-600">Loading promotions...</p>
+    </div>
+  } @else if (error) {
+    <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+      <p class="text-red-800">{{ error }}</p>
+    </div>
+  } @else {
+    <div class="overflow-x-auto">
+      <table class="min-w-full divide-y divide-gray-200">
+        <thead class="bg-gray-50">
+          <tr>
+            <th
+              (click)="sort('storeName')"
+              class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:bg-gray-100"
+            >
+              Store Name
+              @if (sortBy === 'storeName') {
+                <span class="ml-1">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+              }
+            </th>
+            <th
+              (click)="sort('promotionName')"
+              class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:bg-gray-100"
+            >
+              Promotion Name
+              @if (sortBy === 'promotionName') {
+                <span class="ml-1">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+              }
+            </th>
+            <th
+              (click)="sort('discount')"
+              class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:bg-gray-100"
+            >
+              Discount
+              @if (sortBy === 'discount') {
+                <span class="ml-1">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+              }
+            </th>
+            <th
+              (click)="sort('startDate')"
+              class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:bg-gray-100"
+            >
+              Start Date
+              @if (sortBy === 'startDate') {
+                <span class="ml-1">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+              }
+            </th>
+            <th
+              (click)="sort('endDate')"
+              class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:bg-gray-100"
+            >
+              End Date
+              @if (sortBy === 'endDate') {
+                <span class="ml-1">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+              }
+            </th>
+            <th
+              (click)="sort('status')"
+              class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:bg-gray-100"
+            >
+              Status
+              @if (sortBy === 'status') {
+                <span class="ml-1">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+              }
+            </th>
+          </tr>
+        </thead>
+        <tbody class="bg-white divide-y divide-gray-200">
+          @for (promo of promotions; track promo.id || promo.promotionName || $index) {
+            <tr class="hover:bg-gray-50">
+              <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+                {{ promo.storeName || 'N/A' }}
+              </td>
+              <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                {{ promo.promotionName || 'N/A' }}
+              </td>
+              <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                {{ formatPercentage(promo.discount) }}
+              </td>
+              <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                {{ promo.startDate || 'N/A' }}
+              </td>
+              <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                {{ promo.endDate || 'N/A' }}
+              </td>
+              <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                {{ promo.status || 'N/A' }}
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>
+

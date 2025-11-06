@@ -6,41 +6,58 @@
     <!-- Red Items -->
     <div class="space-y-2 mb-4">
       @for (item of codeRedItems; track item.label) {
-        <div class="bg-red-600/50 rounded-lg p-3 backdrop-blur-sm">
+        <button 
+          (click)="selectItem(item)"
+          class="w-full bg-red-600/50 hover:bg-red-600/70 rounded-lg p-3 backdrop-blur-sm transition-colors text-left">
           <div class="flex justify-between items-center">
-            <span>{{ item.label }}</span>
-            <span class="bg-red-700 px-2 py-1 rounded text-sm">{{ item.count }}</span>
+            <span class="font-medium">{{ item.label }}</span>
+            <span class="bg-red-700 px-2 py-1 rounded text-sm font-semibold">{{ item.count }}</span>
           </div>
-        </div>
+        </button>
       }
     </div>
     
     <!-- Green Items -->
     <div class="space-y-2">
       @for (item of codeGreenItems; track item.label) {
-        <div class="bg-green-500/50 rounded-lg p-3 backdrop-blur-sm">
+        <button 
+          (click)="selectItem(item)"
+          class="w-full bg-green-500/50 hover:bg-green-500/70 rounded-lg p-3 backdrop-blur-sm transition-colors text-left">
           <div class="flex justify-between items-center">
-            <span>{{ item.label }}</span>
-            <span class="bg-green-600 px-2 py-1 rounded text-sm">{{ item.count }}</span>
+            <span class="font-medium">{{ item.label }}</span>
+            <span class="bg-green-600 px-2 py-1 rounded text-sm font-semibold">{{ item.count }}</span>
           </div>
-        </div>
+        </button>
       }
     </div>
   </div>
   
   <!-- Promos per Store Section -->
-  <div class="flex-1 bg-gradient-to-b from-purple-500 to-pink-500 text-white p-6 shadow-lg">
+  <div class="flex-1 bg-gradient-to-b from-purple-500 to-pink-500 text-white p-6 shadow-lg overflow-y-auto">
     <h2 class="text-xl font-bold mb-4">Promos per Store</h2>
     
     <div class="space-y-3">
-      @for (promo of promosPerStore; track promo.store) {
-        <div class="bg-white/10 rounded-lg p-4 backdrop-blur-sm">
-          <div class="flex justify-between items-center">
-            <span class="font-medium">{{ promo.store }}</span>
-            <span class="bg-purple-600/50 px-3 py-1 rounded">{{ promo.count }}</span>
-          </div>
+      <button 
+        (click)="selectPromotions()"
+        class="w-full bg-white/10 hover:bg-white/20 rounded-lg p-4 backdrop-blur-sm transition-colors text-left">
+        <div class="flex items-center space-x-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span class="font-medium">Active Promotions</span>
         </div>
-      }
+      </button>
+      
+      <button 
+        (click)="selectCalendar()"
+        class="w-full bg-white/10 hover:bg-white/20 rounded-lg p-4 backdrop-blur-sm transition-colors text-left">
+        <div class="flex items-center space-x-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span class="font-medium">Promo Calendar</span>
+        </div>
+      </button>
     </div>
   </div>
 </div>

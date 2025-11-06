@@ -10,31 +10,31 @@
           <app-sales-view></app-sales-view>
         }
         @case ('deliveries') {
-          <p class="text-gray-600">Deliveries view coming soon...</p>
+          <app-deliveries-view></app-deliveries-view>
         }
         @case ('critical-issues') {
-          <p class="text-gray-600">Critical Issues view coming soon...</p>
+          <app-critical-issues-view></app-critical-issues-view>
         }
         @case ('pos-issues') {
-          <p class="text-gray-600">POS Issues view coming soon...</p>
+          <app-pos-issues-view></app-pos-issues-view>
         }
         @case ('promotions') {
-          <p class="text-gray-600">Promotions view coming soon...</p>
+          <app-promotions-view></app-promotions-view>
         }
         @case ('performance') {
-          <p class="text-gray-600">Performance view coming soon...</p>
+          <app-performance-view></app-performance-view>
         }
         @case ('response-time') {
-          <p class="text-gray-600">Response Time view coming soon...</p>
+          <app-response-time-view></app-response-time-view>
         }
         @case ('weekly-events') {
-          <p class="text-gray-600">Weekly Events view coming soon...</p>
+          <app-weekly-events-view></app-weekly-events-view>
         }
         @case ('positive-feedback') {
-          <p class="text-gray-600">Positive Feedback view coming soon...</p>
+          <app-positive-feedback-view></app-positive-feedback-view>
         }
         @case ('calendar') {
-          <p class="text-gray-600">Calendar view coming soon...</p>
+          <app-calendar-view></app-calendar-view>
         }
         @default {
           <app-sales-view></app-sales-view>
@@ -44,7 +44,7 @@
   </div>
   
   <!-- Right Panel -->
-  <app-right-panel></app-right-panel>
+  <app-right-panel (viewSelected)="setView($event)"></app-right-panel>
 </div>
 
 
