@@ -1293,3 +1293,432 @@ Processing by Api::CalendarController#get_calendar_data as HTML
 Completed 200 OK in 2ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:36:06 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:36:06 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:36:06 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:36:06 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:36:10 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:36:10 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:36:10 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:36:10 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:40:31 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:40:31 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:40:31 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:40:31 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:40:31 -0800
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:40:31 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:40:31 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:40:31 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:40:34 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:40:34 -0800
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:40:34 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:40:34 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:40:34 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:40:34 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:40:34 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:40:34 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:40:42 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:40:42 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:40:42 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:40:42 -0800
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:40:42 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:40:42 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:40:42 -0800
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:40:42 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:42:19 -0800
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:42:19 -0800
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:42:19 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:42:19 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:51:42 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:51:42 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:51:42 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:42 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/weeklyevents/getWeeklyEvents" for ::1 at 2025-11-06 14:51:44 -0800
+Processing by Api::WeeklyEventsController#get_weekly_events as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/responsetime/getResponseTimesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:45 -0800
+Processing by Api::ResponseTimesController#get_response_times_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/weeklyevents/getWeeklyEvents" for ::1 at 2025-11-06 14:51:46 -0800
+Processing by Api::WeeklyEventsController#get_weekly_events as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/positiveFeedback/getPositiveFeedbackSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:47 -0800
+Processing by Api::FeedbackController#get_positive_feedback_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/activepromotions/getPromotionsSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:50 -0800
+Processing by Api::PromotionsController#get_promotions_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/performance/getStorePerformanceSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:51 -0800
+Processing by Api::PerformanceController#get_store_performance_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssuesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:52 -0800
+Processing by Api::PosIssuesController#get_pos_issues_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssuesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:51:53 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/weeklyevents/getWeeklyEvents" for ::1 at 2025-11-06 14:52:00 -0800
+Processing by Api::WeeklyEventsController#get_weekly_events as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 14:52:02 -0800
+Processing by Api::CalendarController#get_calendar_data as HTML
+Completed 200 OK in 2ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/ApplicationIssue/getApplicationIssue" for ::1 at 2025-11-06 14:52:18 -0800
+Processing by Api::ApplicationIssuesController#get_application_issue as HTML
+  Parameters: {"application_issue" => {}}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/TicketStatus/getTicketStatus" for ::1 at 2025-11-06 14:52:23 -0800
+Processing by Api::TicketStatusController#get_ticket_status as HTML
+  Parameters: {"ticket_status" => {}}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/Configuration/getConfiguration" for ::1 at 2025-11-06 14:52:30 -0800
+Processing by Api::ConfigurationController#get_configuration as HTML
+  Parameters: {"configuration" => {}}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/Configuration/getConfiguration" for ::1 at 2025-11-06 14:52:33 -0800
+Processing by Api::ConfigurationController#get_configuration as HTML
+  Parameters: {"configuration" => {}}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:39 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/deliveries/getStoreDeliveriesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:40 -0800
+Processing by Api::DeliveriesController#get_store_deliveries_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssuesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:41 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:41 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssuesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:43 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssuesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:44 -0800
+Processing by Api::PosIssuesController#get_pos_issues_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/activepromotions/getPromotionsSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:44 -0800
+Processing by Api::PromotionsController#get_promotions_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 5ms (Views: 0.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 4.6ms)
+
+
+Started GET "/api/performance/getStorePerformanceSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:45 -0800
+Processing by Api::PerformanceController#get_store_performance_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/responsetime/getResponseTimesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:46 -0800
+Processing by Api::ResponseTimesController#get_response_times_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/weeklyevents/getWeeklyEvents" for ::1 at 2025-11-06 14:52:46 -0800
+Processing by Api::WeeklyEventsController#get_weekly_events as HTML
+Completed 200 OK in 2ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.7ms)
+
+
+Started GET "/api/positiveFeedback/getPositiveFeedbackSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:47 -0800
+Processing by Api::FeedbackController#get_positive_feedback_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 14:52:48 -0800
+Processing by Api::CalendarController#get_calendar_data as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:52:49 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:53:41 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 14:53:48 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 14:53:48 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 14:53:48 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 14:53:48 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+

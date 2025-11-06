@@ -83,6 +83,10 @@ export class RightPanelComponent implements OnInit {
   selectCalendar() {
     this.viewSelected.emit('calendar');
   }
+  
+  selectAbout() {
+    this.viewSelected.emit('about');
+  }
 }
 
 

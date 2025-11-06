@@ -1,6 +1,9 @@
 <div class="min-h-screen bg-gray-100 flex">
   <!-- Left Panel -->
-  <app-left-panel (viewSelected)="setView($event)"></app-left-panel>
+  <app-left-panel 
+    (viewSelected)="setView($event)"
+    (chatMessageAdded)="onChatMessageAdded($event)">
+  </app-left-panel>
   
   <!-- Main Content Area -->
   <div class="flex-1 flex flex-col">
@@ -35,6 +38,15 @@
         }
         @case ('calendar') {
           <app-calendar-view></app-calendar-view>
+        }
+        @case ('chat') {
+          <app-chat-view 
+            [chatHistory]="chatHistory"
+            (clearChatEvent)="onClearChat()">
+          </app-chat-view>
+        }
+        @case ('about') {
+          <app-about-view></app-about-view>
         }
         @default {
           <app-sales-view></app-sales-view>

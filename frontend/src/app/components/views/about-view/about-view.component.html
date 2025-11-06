@@ -1,0 +1,89 @@
+<div class="h-full flex flex-col p-6 bg-white rounded-lg shadow-md">
+  <h2 class="text-3xl font-bold mb-6 text-gray-800">Technology Stack</h2>
+  
+  <!-- Tabs -->
+  <div class="flex space-x-2 mb-6 border-b border-gray-200">
+    @for (tab of tabs; track tab.id) {
+      <button
+        (click)="selectTab(tab.id)"
+        [class]="activeTab === tab.id 
+          ? 'border-b-2 border-blue-600 text-blue-600 font-semibold' 
+          : 'text-gray-500 hover:text-gray-700'"
+        class="px-4 py-2 transition-colors">
+        <span class="mr-2">{{ tab.icon }}</span>
+        {{ tab.label }}
+      </button>
+    }
+  </div>
+  
+  <!-- Tab Content -->
+  <div class="flex-1 overflow-y-auto">
+    @switch (activeTab) {
+      @case ('frontend') {
+        <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 border border-blue-200">
+          <h3 class="text-2xl font-semibold mb-4 text-blue-800">Frontend Technologies</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            @for (tech of frontendTech; track tech.name) {
+              <div class="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                  <h4 class="font-semibold text-gray-800">{{ tech.name }}</h4>
+                  <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">{{ tech.version }}</span>
+                </div>
+                <p class="text-sm text-gray-600">{{ tech.description }}</p>
+              </div>
+            }
+          </div>
+        </div>
+      }
+      
+      @case ('backend') {
+        <div class="bg-gradient-to-r from-green-50 to-emerald-50 rounded-lg p-6 border border-green-200">
+          <h3 class="text-2xl font-semibold mb-4 text-green-800">Backend Technologies</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            @for (tech of backendTech; track tech.name) {
+              <div class="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                  <h4 class="font-semibold text-gray-800">{{ tech.name }}</h4>
+                  <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">{{ tech.version }}</span>
+                </div>
+                <p class="text-sm text-gray-600">{{ tech.description }}</p>
+              </div>
+            }
+          </div>
+        </div>
+      }
+      
+      @case ('tools') {
+        <div class="bg-gradient-to-r from-purple-50 to-pink-50 rounded-lg p-6 border border-purple-200">
+          <h3 class="text-2xl font-semibold mb-4 text-purple-800">Development Tools</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            @for (tool of devTools; track tool.name) {
+              <div class="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+                <div class="flex justify-between items-start mb-2">
+                  <h4 class="font-semibold text-gray-800">{{ tool.name }}</h4>
+                  <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">{{ tool.version }}</span>
+                </div>
+                <p class="text-sm text-gray-600">{{ tool.description }}</p>
+              </div>
+            }
+          </div>
+        </div>
+      }
+      
+      @case ('architecture') {
+        <div class="bg-gradient-to-r from-amber-50 to-orange-50 rounded-lg p-6 border border-amber-200">
+          <h3 class="text-2xl font-semibold mb-4 text-amber-800">Architecture & Patterns</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            @for (pattern of architecture; track pattern.name) {
+              <div class="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow">
+                <h4 class="font-semibold text-gray-800 mb-2">{{ pattern.name }}</h4>
+                <p class="text-sm text-gray-600">{{ pattern.description }}</p>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    }
+  </div>
+</div>
+

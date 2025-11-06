@@ -12,6 +12,8 @@ import { ResponseTimeViewComponent } from '../views/response-time-view/response-
 import { WeeklyEventsViewComponent } from '../views/weekly-events-view/weekly-events-view.component';
 import { PositiveFeedbackViewComponent } from '../views/positive-feedback-view/positive-feedback-view.component';
 import { CalendarViewComponent } from '../views/calendar-view/calendar-view.component';
+import { ChatViewComponent, ChatMessage } from '../views/chat-view/chat-view.component';
+import { AboutViewComponent } from '../views/about-view/about-view.component';
 
 @Component({
   selector: 'app-dashboard',
@@ -29,16 +31,32 @@ import { CalendarViewComponent } from '../views/calendar-view/calendar-view.comp
     ResponseTimeViewComponent,
     WeeklyEventsViewComponent,
     PositiveFeedbackViewComponent,
-    CalendarViewComponent
+    CalendarViewComponent,
+    ChatViewComponent,
+    AboutViewComponent
   ],
   templateUrl: './dashboard.component.html',
   styleUrl: './dashboard.component.css'
 })
 export class DashboardComponent {
   currentView = signal<string>('sales');
+  chatHistory: ChatMessage[] = [];
   
   setView(view: string) {
     this.currentView.set(view);
+  }
+  
+  onChatMessageAdded(message: ChatMessage) {
+    // If agent changed message, clear history first
+    if (message.agent === 'System' && message.response === 'Agent changed. Chat cleared.') {
+      this.chatHistory = [message];
+    } else {
+      this.chatHistory.push(message);
+    }
+  }
+  
+  onClearChat() {
+    this.chatHistory = [];
   }
 }
 
