@@ -1,28 +1,26 @@
-<div class="w-64 bg-gradient-to-b from-sky-400 to-blue-600 text-white shadow-lg flex flex-col h-screen">
-  <!-- Reports Section Header -->
-  <div class="p-6 border-b border-blue-500">
-    <h2 class="text-xl font-bold">Reports</h2>
+<div class="w-64 bg-gray-100 flex flex-col h-screen">
+  <!-- Reports Section -->
+  <div class="bg-gradient-to-r from-sky-100 to-blue-100 rounded-lg p-4 m-4 border border-sky-200">
+    <h3 class="text-lg font-semibold mb-3 text-sky-800">Reports</h3>
+    <nav class="space-y-2">
+      @for (item of menuItems; track item.id) {
+        <button
+          (click)="selectView(item.id)"
+          class="w-full flex items-center space-x-2 hover:bg-sky-50 p-2 rounded cursor-pointer transition-colors text-left"
+        >
+          <span class="text-lg">{{ item.icon }}</span>
+          <span class="text-sky-800">{{ item.label }}</span>
+        </button>
+      }
+    </nav>
   </div>
   
-  <!-- Navigation Menu -->
-  <nav class="py-4 flex-1 overflow-y-auto">
-    @for (item of menuItems; track item.id) {
-      <button
-        (click)="selectView(item.id)"
-        class="w-full px-6 py-3 text-left hover:bg-blue-500/50 transition-colors flex items-center gap-3"
-      >
-        <span class="text-xl">{{ item.icon }}</span>
-        <span>{{ item.label }}</span>
-      </button>
-    }
-  </nav>
-  
   <!-- Virtual Agent Section -->
-  <div class="p-6 bg-gradient-to-b from-indigo-500 to-blue-600 border-t border-blue-500">
-    <h3 class="text-lg font-semibold mb-3 text-white">Virtual Agent</h3>
+  <div class="bg-gradient-to-r from-blue-100 to-indigo-100 rounded-lg p-4 m-4 border border-blue-200">
+    <h3 class="text-lg font-semibold mb-3 text-blue-800">Virtual Agent</h3>
     <form (ngSubmit)="submitQuestion()" class="space-y-3">
       <div>
-        <label class="block text-sm font-medium mb-1 text-blue-100">What can I help you with?</label>
+        <label class="block text-sm font-medium mb-1 text-blue-700">What can I help you with?</label>
         <select 
           [(ngModel)]="selectedAgent"
           name="agent"
@@ -33,7 +31,7 @@
         </select>
       </div>
       <div>
-        <label class="block text-sm font-medium mb-1 text-blue-100">Please type your question</label>
+        <label class="block text-sm font-medium mb-1 text-blue-700">Please type your question</label>
         <input 
           type="text" 
           [(ngModel)]="question"

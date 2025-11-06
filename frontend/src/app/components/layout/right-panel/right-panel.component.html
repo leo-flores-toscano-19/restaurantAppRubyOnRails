@@ -1,80 +1,88 @@
-<div class="w-80 flex flex-col">
+<div class="w-80 bg-gray-100 flex flex-col h-screen p-4 overflow-y-auto">
   <!-- Code Red/Green Section -->
-  <div class="bg-gradient-to-b from-red-500 to-red-600 text-white p-6 shadow-lg">
-    <h2 class="text-xl font-bold mb-4">Code Red / Green</h2>
+  <div class="bg-gradient-to-r from-red-100 to-green-100 rounded-lg p-4 mb-4 border border-red-200">
+    <h3 class="text-lg font-semibold mb-3 text-red-800">Code Red/Green</h3>
     
     <!-- Red Items -->
-    <div class="space-y-2 mb-4">
+    <ul class="space-y-2 mb-4">
       @for (item of codeRedItems; track item.label) {
-        <button 
-          (click)="selectItem(item)"
-          class="w-full bg-red-600/50 hover:bg-red-600/70 rounded-lg p-3 backdrop-blur-sm transition-colors text-left">
-          <div class="flex justify-between items-center">
-            <span class="font-medium">{{ item.label }}</span>
-            <span class="bg-red-700 px-2 py-1 rounded text-sm font-semibold">{{ item.count }}</span>
-          </div>
-        </button>
+        <li>
+          <button 
+            (click)="selectItem(item)"
+            class="w-full flex items-center space-x-2 hover:bg-red-50 p-2 rounded cursor-pointer transition-colors text-left">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+            <span class="text-red-800 flex-1">{{ item.label }}</span>
+            <span class="bg-red-200 text-red-800 px-2 py-1 rounded text-sm font-semibold">{{ item.count }}</span>
+          </button>
+        </li>
       }
-    </div>
+    </ul>
     
     <!-- Green Items -->
-    <div class="space-y-2">
+    <ul class="space-y-2">
       @for (item of codeGreenItems; track item.label) {
-        <button 
-          (click)="selectItem(item)"
-          class="w-full bg-green-500/50 hover:bg-green-500/70 rounded-lg p-3 backdrop-blur-sm transition-colors text-left">
-          <div class="flex justify-between items-center">
-            <span class="font-medium">{{ item.label }}</span>
-            <span class="bg-green-600 px-2 py-1 rounded text-sm font-semibold">{{ item.count }}</span>
-          </div>
-        </button>
+        <li>
+          <button 
+            (click)="selectItem(item)"
+            class="w-full flex items-center space-x-2 hover:bg-green-50 p-2 rounded cursor-pointer transition-colors text-left">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span class="text-green-800 flex-1">{{ item.label }}</span>
+            <span class="bg-green-200 text-green-800 px-2 py-1 rounded text-sm font-semibold">{{ item.count }}</span>
+          </button>
+        </li>
       }
-    </div>
+    </ul>
   </div>
   
   <!-- Promos per Store Section -->
-  <div class="flex-1 bg-gradient-to-b from-purple-500 to-pink-500 text-white p-6 shadow-lg overflow-y-auto">
-    <h2 class="text-xl font-bold mb-4">Promos per Store</h2>
+  <div class="bg-gradient-to-r from-purple-100 to-pink-100 rounded-lg p-4 mb-4 border border-purple-200">
+    <h3 class="text-lg font-semibold mb-3 text-purple-800">Promos per Store</h3>
     
-    <div class="space-y-3">
-      <button 
-        (click)="selectPromotions()"
-        class="w-full bg-white/10 hover:bg-white/20 rounded-lg p-4 backdrop-blur-sm transition-colors text-left">
-        <div class="flex items-center space-x-2">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+    <ul class="space-y-2">
+      <li>
+        <button 
+          (click)="selectPromotions()"
+          class="w-full flex items-center space-x-2 hover:bg-purple-50 p-2 rounded cursor-pointer transition-colors text-left">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
-          <span class="font-medium">Active Promotions</span>
-        </div>
-      </button>
+          <span class="text-purple-800">Active Promotions</span>
+        </button>
+      </li>
       
-      <button 
-        (click)="selectCalendar()"
-        class="w-full bg-white/10 hover:bg-white/20 rounded-lg p-4 backdrop-blur-sm transition-colors text-left">
-        <div class="flex items-center space-x-2">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <li>
+        <button 
+          (click)="selectCalendar()"
+          class="w-full flex items-center space-x-2 hover:bg-pink-50 p-2 rounded cursor-pointer transition-colors text-left">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
-          <span class="font-medium">Promo Calendar</span>
-        </div>
-      </button>
-    </div>
+          <span class="text-pink-800">Promo Calendar</span>
+        </button>
+      </li>
+    </ul>
   </div>
   
   <!-- About This App Section -->
-  <div class="bg-gradient-to-b from-teal-500 to-cyan-500 text-white p-6 shadow-lg">
-    <h2 class="text-xl font-bold mb-4">About This App</h2>
+  <div class="bg-gradient-to-r from-teal-100 to-cyan-100 rounded-lg p-4 border border-teal-200">
+    <h3 class="text-lg font-semibold mb-3 text-teal-800">About This App</h3>
     
-    <button 
-      (click)="selectAbout()"
-      class="w-full bg-white/10 hover:bg-white/20 rounded-lg p-4 backdrop-blur-sm transition-colors text-left">
-      <div class="flex items-center space-x-2">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-        <span class="font-medium">Technology Stack</span>
-      </div>
-    </button>
+    <ul class="space-y-2">
+      <li>
+        <button 
+          (click)="selectAbout()"
+          class="w-full flex items-center space-x-2 hover:bg-teal-50 p-2 rounded cursor-pointer transition-colors text-left">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span class="text-teal-800">Technology Stack</span>
+        </button>
+      </li>
+    </ul>
   </div>
 </div>
 
