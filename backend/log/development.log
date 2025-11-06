@@ -1,0 +1,870 @@
+Started GET "/up" for ::1 at 2025-11-06 12:53:31 -0800
+  [1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" varchar NOT NULL PRIMARY KEY) /*application='Backend'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" varchar NOT NULL PRIMARY KEY, "value" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+Processing by Rails::HealthController#show as */*
+  Rendering html template
+  Rendered html template (Duration: 0.0ms | GC: 0.0ms)
+Completed 200 OK in 5ms (Views: 2.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 12:53:31 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 12:53:38 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 12:53:40 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started POST "/api/ApplicationIssue/getApplicationIssue" for ::1 at 2025-11-06 12:53:43 -0800
+Processing by Api::ApplicationIssuesController#get_application_issue as JSON
+  Parameters: {"application_issue" => {}}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::ApplicationIssueRepositoryJson):
+  
+app/controllers/api/application_issues_controller.rb:25:in 'Api::ApplicationIssuesController#set_application_issue_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 12:53:45 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::DeliveryRepositoryJson):
+  
+app/controllers/api/deliveries_controller.rb:28:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 12:53:47 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::CalendarRepositoryJson):
+  
+app/controllers/api/calendar_controller.rb:17:in 'Api::CalendarController#set_calendar_service'
+Started GET "/" for 127.0.0.1 at 2025-11-06 12:53:51 -0800
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /opt/homebrew/lib/ruby/gems/3.4.0/gems/railties-8.1.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /opt/homebrew/lib/ruby/gems/3.4.0/gems/railties-8.1.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.3ms | GC: 0.0ms)
+Completed 200 OK in 10ms (Views: 0.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/icon.png" for 127.0.0.1 at 2025-11-06 12:53:51 -0800
+Started GET "/icon.png" for 127.0.0.1 at 2025-11-06 12:53:51 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/icon.png"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/icon.png"):
+  
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:55:23 -0800
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/application_issue_repository.rb to define constant ApplicationIssueRepository, but didn't):
+  
+app/controllers/api/sales_controller.rb:5:in 'block in <main>'
+app/controllers/api/sales_controller.rb:5:in 'Array#each'
+app/controllers/api/sales_controller.rb:5:in '<main>'
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 12:55:23 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 12:56:35 -0800
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/application_issue_repository.rb to define constant ApplicationIssueRepository, but didn't):
+  
+app/controllers/api/sales_controller.rb:3:in 'block in <main>'
+app/controllers/api/sales_controller.rb:3:in 'Array#each'
+app/controllers/api/sales_controller.rb:3:in '<main>'
+Started POST "/api/ApplicationIssue/getApplicationIssue" for ::1 at 2025-11-06 12:56:37 -0800
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/calendar_repository.rb to define constant CalendarRepository, but didn't):
+  
+app/controllers/api/application_issues_controller.rb:3:in 'block in <main>'
+app/controllers/api/application_issues_controller.rb:3:in 'Array#each'
+app/controllers/api/application_issues_controller.rb:3:in '<main>'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 12:56:39 -0800
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/configuration_repository.rb to define constant ConfigurationRepository, but didn't):
+  
+app/controllers/api/deliveries_controller.rb:3:in 'block in <main>'
+app/controllers/api/deliveries_controller.rb:3:in 'Array#each'
+app/controllers/api/deliveries_controller.rb:3:in '<main>'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:57:04 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/" for 127.0.0.1 at 2025-11-06 12:57:09 -0800
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /opt/homebrew/lib/ruby/gems/3.4.0/gems/railties-8.1.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /opt/homebrew/lib/ruby/gems/3.4.0/gems/railties-8.1.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.5ms | GC: 0.0ms)
+Completed 200 OK in 3ms (Views: 1.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:57:12 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 12:57:30 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 12:57:32 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started POST "/api/ApplicationIssue/getApplicationIssue" for ::1 at 2025-11-06 12:57:35 -0800
+Processing by Api::ApplicationIssuesController#get_application_issue as JSON
+  Parameters: {"application_issue" => {}}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::ApplicationIssueRepositoryJson):
+  
+app/controllers/api/application_issues_controller.rb:25:in 'Api::ApplicationIssuesController#set_application_issue_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 12:57:38 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::DeliveryRepositoryJson):
+  
+app/controllers/api/deliveries_controller.rb:28:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 12:57:40 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::CalendarRepositoryJson):
+  
+app/controllers/api/calendar_controller.rb:17:in 'Api::CalendarController#set_calendar_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:57:42 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 12:58:25 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 12:58:28 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started POST "/api/ApplicationIssue/getApplicationIssue" for ::1 at 2025-11-06 12:58:35 -0800
+Processing by Api::ApplicationIssuesController#get_application_issue as JSON
+  Parameters: {"application_issue" => {}}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::ApplicationIssueRepositoryJson):
+  
+app/controllers/api/application_issues_controller.rb:25:in 'Api::ApplicationIssuesController#set_application_issue_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 12:58:37 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::DeliveryRepositoryJson):
+  
+app/controllers/api/deliveries_controller.rb:28:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 12:58:40 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::CalendarRepositoryJson):
+  
+app/controllers/api/calendar_controller.rb:17:in 'Api::CalendarController#set_calendar_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:58:43 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:58:50 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:58:54 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:58:55 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:58:55 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 12:59:51 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 12:59:54 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started POST "/api/ApplicationIssue/getApplicationIssue" for ::1 at 2025-11-06 12:59:56 -0800
+Processing by Api::ApplicationIssuesController#get_application_issue as JSON
+  Parameters: {"application_issue" => {}}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::ApplicationIssueRepositoryJson):
+  
+app/controllers/api/application_issues_controller.rb:25:in 'Api::ApplicationIssuesController#set_application_issue_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 12:59:58 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:00 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:01 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:02 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:00:50 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:00:52 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:54 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:57 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:58 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:00:58 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:01:30 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:01:32 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:01:35 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::SalesRepositoryJson):
+  
+app/controllers/api/sales_controller.rb:30:in 'Api::SalesController#set_sales_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 13:02:18 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::DeliveryRepositoryJson):
+  
+app/controllers/api/deliveries_controller.rb:28:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 13:02:22 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (uninitialized constant Repositories::Json::CalendarRepositoryJson):
+  
+app/controllers/api/calendar_controller.rb:17:in 'Api::CalendarController#set_calendar_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 13:02:44 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/application_issue_repository.rb to define constant ApplicationIssueRepository, but didn't):
+  
+app/controllers/application_controller.rb:12:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:12:in 'Array#each'
+app/controllers/application_controller.rb:12:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/calendar_controller.rb:17:in 'Api::CalendarController#set_calendar_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:02:48 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/calendar_repository.rb to define constant CalendarRepository, but didn't):
+  
+app/controllers/application_controller.rb:12:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:12:in 'Array#each'
+app/controllers/application_controller.rb:12:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:02:54 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 4ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/configuration_repository.rb to define constant ConfigurationRepository, but didn't):
+  
+app/controllers/application_controller.rb:12:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:12:in 'Array#each'
+app/controllers/application_controller.rb:12:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 13:02:56 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.6ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/critical_issues_repository.rb to define constant CriticalIssuesRepository, but didn't):
+  
+app/controllers/application_controller.rb:12:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:12:in 'Array#each'
+app/controllers/application_controller.rb:12:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/deliveries_controller.rb:28:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:02:59 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/delivery_repository.rb to define constant DeliveryRepository, but didn't):
+  
+app/controllers/application_controller.rb:12:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:12:in 'Array#each'
+app/controllers/application_controller.rb:12:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:03:01 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/feedback_repository.rb to define constant FeedbackRepository, but didn't):
+  
+app/controllers/application_controller.rb:12:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:12:in 'Array#each'
+app/controllers/application_controller.rb:12:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:03:50 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/application_issue_repository.rb to define constant ApplicationIssueRepository, but didn't):
+  
+app/controllers/application_controller.rb:17:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:16:in 'Array#each'
+app/controllers/application_controller.rb:16:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 13:03:52 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/calendar_repository.rb to define constant CalendarRepository, but didn't):
+  
+app/controllers/application_controller.rb:17:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:16:in 'Array#each'
+app/controllers/application_controller.rb:16:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/deliveries_controller.rb:28:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:03:54 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/configuration_repository.rb to define constant ConfigurationRepository, but didn't):
+  
+app/controllers/application_controller.rb:17:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:16:in 'Array#each'
+app/controllers/application_controller.rb:16:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:04:11 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 7ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/application_issue_repository.rb to define constant ApplicationIssueRepository, but didn't):
+  
+app/services/application_issue_service.rb:4:in 'block in <main>'
+app/services/application_issue_service.rb:4:in 'Array#each'
+app/services/application_issue_service.rb:4:in '<main>'
+app/controllers/application_controller.rb:24:in 'Kernel#load'
+app/controllers/application_controller.rb:24:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:23:in 'Array#each'
+app/controllers/application_controller.rb:23:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:04:13 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 2ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/calendar_repository.rb to define constant CalendarRepository, but didn't):
+  
+app/services/application_issue_service.rb:4:in 'block in <main>'
+app/services/application_issue_service.rb:4:in 'Array#each'
+app/services/application_issue_service.rb:4:in '<main>'
+app/controllers/application_controller.rb:24:in 'Kernel#load'
+app/controllers/application_controller.rb:24:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:23:in 'Array#each'
+app/controllers/application_controller.rb:23:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:04:14 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 2ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/configuration_repository.rb to define constant ConfigurationRepository, but didn't):
+  
+app/services/application_issue_service.rb:4:in 'block in <main>'
+app/services/application_issue_service.rb:4:in 'Array#each'
+app/services/application_issue_service.rb:4:in '<main>'
+app/controllers/application_controller.rb:24:in 'Kernel#load'
+app/controllers/application_controller.rb:24:in 'block in ApplicationController#ensure_repositories_loaded'
+app/controllers/application_controller.rb:23:in 'Array#each'
+app/controllers/application_controller.rb:23:in 'ApplicationController#ensure_repositories_loaded'
+app/controllers/api/sales_controller.rb:29:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:05:37 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/application_issue_repository.rb to define constant ApplicationIssueRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:06:02 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/calendar_repository.rb to define constant CalendarRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 13:06:05 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.5ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/configuration_repository.rb to define constant ConfigurationRepository, but didn't):
+  
+app/services/delivery_service.rb:4:in 'block in <main>'
+app/services/delivery_service.rb:4:in 'Array#each'
+app/services/delivery_service.rb:4:in '<main>'
+app/controllers/api/deliveries_controller.rb:30:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 13:06:12 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 2ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.6ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/critical_issues_repository.rb to define constant CriticalIssuesRepository, but didn't):
+  
+app/services/calendar_service.rb:4:in 'block in <main>'
+app/services/calendar_service.rb:4:in 'Array#each'
+app/services/calendar_service.rb:4:in '<main>'
+app/controllers/api/calendar_controller.rb:19:in 'Api::CalendarController#set_calendar_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:06:14 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 3ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.3ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/delivery_repository.rb to define constant DeliveryRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:06:17 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/feedback_repository.rb to define constant FeedbackRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:06:17 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/performance_repository.rb to define constant PerformanceRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:06:18 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 2ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/pos_issues_repository.rb to define constant PosIssuesRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:07:07 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 4ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.6ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/positive_feedback_repository.rb to define constant PositiveFeedbackRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:07:08 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/promotion_repository.rb to define constant PromotionRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:07:10 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/response_time_repository.rb to define constant ResponseTimeRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/api/deliveries/getStoreDeliveries" for ::1 at 2025-11-06 13:07:12 -0800
+Processing by Api::DeliveriesController#get_store_deliveries as JSON
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/sales_repository.rb to define constant SalesRepository, but didn't):
+  
+app/services/delivery_service.rb:4:in 'block in <main>'
+app/services/delivery_service.rb:4:in 'Array#each'
+app/services/delivery_service.rb:4:in '<main>'
+app/controllers/api/deliveries_controller.rb:30:in 'Api::DeliveriesController#set_delivery_service'
+Started GET "/api/calendar/getCalendarData" for ::1 at 2025-11-06 13:07:18 -0800
+Processing by Api::CalendarController#get_calendar_data as JSON
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/ticket_status_repository.rb to define constant TicketStatusRepository, but didn't):
+  
+app/services/calendar_service.rb:4:in 'block in <main>'
+app/services/calendar_service.rb:4:in 'Array#each'
+app/services/calendar_service.rb:4:in '<main>'
+app/controllers/api/calendar_controller.rb:19:in 'Api::CalendarController#set_calendar_service'
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:07:20 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 500 Internal Server Error in 1ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+Zeitwerk::NameError (expected file /Users/leoft/Documents/projects/RubyOnRails/backend/app/repositories/weekly_events_repository.rb to define constant WeeklyEventsRepository, but didn't):
+  
+app/services/sales_service.rb:4:in 'block in <main>'
+app/services/sales_service.rb:4:in 'Array#each'
+app/services/sales_service.rb:4:in '<main>'
+app/controllers/api/sales_controller.rb:33:in 'Api::SalesController#set_sales_service'
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:07:20 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:07:33 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 3ms (Views: 0.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:07:33 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:12:00 -0800
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 200 OK in 3ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:12:11 -0800
+Processing by Api::SalesController#get_store_sales as JSON
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSalesSorted?sortBy=currentSales&sortDirection=desc" for ::1 at 2025-11-06 13:12:17 -0800
+Processing by Api::SalesController#get_store_sales_sorted as JSON
+  Parameters: {"sortBy" => "currentSales", "sortDirection" => "desc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:12:22 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:12:22 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:12:30 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:12:30 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 13:19:45 -0800
+Processing by Api::SalesController#get_store_sales as */*
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:23:26 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:23:27 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSales" for 127.0.0.1 at 2025-11-06 13:26:15 -0800
+Processing by Api::SalesController#get_store_sales as HTML
+Completed 200 OK in 1ms (Views: 0.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:26:15 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:26:18 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/favicon.ico" for 127.0.0.1 at 2025-11-06 13:26:20 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 13:50:26 -0800
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/sales" for ::1 at 2025-11-06 13:50:55 -0800
+  
+ActionController::RoutingError (No route matches [GET] "/api/sales"):
+  
