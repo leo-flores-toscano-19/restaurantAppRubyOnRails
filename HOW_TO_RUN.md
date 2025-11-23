@@ -43,12 +43,6 @@ The start scripts will:
 
 ---
 
-### 3. Initial Setup
-```bash
-git clone https://dev.azure.com/MonkeyMediaSoftware/msi/_git/mms-Leo
-cd RubyOnRails
-```
-
 #### Backend dependencies
 ```bash
 cd backend
