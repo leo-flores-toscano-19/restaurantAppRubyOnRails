@@ -15,12 +15,10 @@ The application follows a modern full-stack architecture where:
 Services are being created to extract report data from JSON files produced by the AI, implemented as Rails service objects and Angular services. 
 
 # Author
-Leonardo Flores Toscano. May 7, 2025
+Leonardo Flores Toscano + AI. November, 2025
 
 # How it all started.
-This project was initiated as part of the AI Challenge Week hosted by [Valsoft](https://www.valsoftcorp.com/) and backed of by [Monkey Soft Solutions](https://www.monkeysoftsolutions.com/) 
-
-This project is driven by the desire to effectively illustrate the capabilities of modern web technologies to my colleagues within the organization. The choice of Ruby on Rails, Angular, and Tailwind CSS represents a powerful combination of mature, battle-tested frameworks that enable rapid development while maintaining code quality and scalability.
+I wanted to re-create an application I created for a demo but with different tech stacks. It is the turn of Ruby on Rails. I generated this app with the help of an AI agent.
 
 The development process commenced with setting up a Rails API backend and an Angular frontend that can run independently during development. This separation allows for faster development cycles with hot-reload capabilities. For production, the Angular frontend can be built as static assets and served from Rails or deployed separately. During this collaborative development with the AI agent, we integrated Tailwind CSS for a modern, utility-first styling approach that ensures consistent design and rapid UI development.
 
@@ -33,65 +31,6 @@ The application architecture is flexible: during development, Rails and Angular 
 ![Application Screenshot](critical_issues.png)
 ![Application Screenshot](store_sales.png)
 ![Application Screenshot](code_preview.png)
-
-## Videos
-
-I have created 2 videos to showcase the app. Please look for them in root directory
-
-* appintro-may-7-2025.mp4
-* codeLook-may-7-2025.mp4
-
-## Pre-Installation
-
-Before you can run this application, you'll need to set up your development environment. Follow these simple steps based on your operating system if you need to. You might already have this on your systems.
-
-### For Mac Users
-1. Install Homebrew (package manager):
-   - Open Terminal (press Cmd + Space, type "Terminal" and press Enter)
-   - Copy and paste this command:
-   ```bash
-   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-   ```
-
-2. Install Git:
-   - Open Terminal
-   - Type: `brew install git`
-
-3. Install Visual Studio Code:
-   - Visit [https://code.visualstudio.com/](https://code.visualstudio.com/)
-   - Click the Mac download button
-   - Open the downloaded file and drag VS Code to your Applications folder
-
-### For Windows Users
-1. Install Git:
-   - Visit [https://git-scm.com/download/win](https://git-scm.com/download/win)
-   - Download and run the installer
-   - Use the default settings during installation
-
-2. Install Visual Studio Code:
-   - Visit [https://code.visualstudio.com/](https://code.visualstudio.com/)
-   - Click the Windows download button
-   - Run the installer and follow the prompts
-
-### Downloading the Project
-You have three options to download this project:
-
-1. **Using VS Code (Easiest)**:
-   - Open VS Code
-   - Press `Cmd+Shift+P` (Mac) or `Ctrl+Shift+P` (Windows)
-   - Type "Git: Clone" and press Enter
-   - Paste this URL: `https://dev.azure.com/MonkeyMediaSoftware/msi/_git/mms-Leo`
-   - Choose where to save the project
-
-2. **Using Terminal/Command Prompt**:
-   - Open Terminal (Mac) or Command Prompt (Windows)
-   - Navigate to where you want to save the project
-   - Type: `git clone https://dev.azure.com/MonkeyMediaSoftware/msi/_git/mms-Leo`
-
-3. **Using Git Bash (Windows)**:
-   - Open Git Bash
-   - Navigate to where you want to save the project
-   - Type: `git clone https://dev.azure.com/MonkeyMediaSoftware/msi/_git/mms-Leo`
 
 ## Installation
 

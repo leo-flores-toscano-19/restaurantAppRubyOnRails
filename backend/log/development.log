@@ -1844,3 +1844,24 @@ Processing by Api::CriticalIssuesController#get_critical_issues_sorted as HTML
 Completed 200 OK in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
 
 
+Started GET "/api/sales/getStoreSales" for ::1 at 2025-11-06 15:39:19 -0800
+Started GET "/api/criticalissues/getCriticalIssues" for ::1 at 2025-11-06 15:39:19 -0800
+Started GET "/api/sales/getStoreSalesSorted?sortBy=storeName&sortDirection=asc" for ::1 at 2025-11-06 15:39:19 -0800
+Processing by Api::CriticalIssuesController#get_critical_issues as HTML
+Processing by Api::SalesController#get_store_sales as HTML
+Processing by Api::SalesController#get_store_sales_sorted as HTML
+  Parameters: {"sortBy" => "storeName", "sortDirection" => "asc"}
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Completed 200 OK in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/posissues/getPosIssues" for ::1 at 2025-11-06 15:39:19 -0800
+Processing by Api::PosIssuesController#get_pos_issues as HTML
+Completed 200 OK in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+

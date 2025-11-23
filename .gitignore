@@ -1,0 +1,15 @@
+# Logs and PID files from start/stop scripts
+tmp/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore all .md files except README.md, HOW_TO_RUN.md, and ARCHITECTURE_EXPLANATION.md (root level only)
+*.md
+**/*.md
+!README.md
+!HOW_TO_RUN.md
+!ARCHITECTURE_EXPLANATION.md
+
